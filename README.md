@@ -177,6 +177,8 @@ We intentionally **exclude** pure Atari / MuJoCo / classic RL benchmarks, and we
 
 - **[MLE-Bench](https://github.com/openai/mle-bench)** *(ICLR 2025, OpenAI)* — 75 Kaggle-style ML engineering competitions with human Kaggle leaderboards as baselines. The standard ML-engineer agent benchmark. 📄 [Paper](https://arxiv.org/abs/2410.07095)
 
+- **[Bench-DoReMi](https://github.com/HeartyHaven/Bench-DoReMi)** *(arXiv 2026)* — Sandboxed environment where an LLM agent repairs a faulty image, text or tabular model through Python tools (read weights, write code, or a budget of model runs, no gradients), and an outside evaluator verifies the fix on hidden test sets. 📄 [Paper](https://arxiv.org/abs/2612.04093)
+
 - **[PaperBench](https://github.com/openai/preparedness)** *(ICML 2025, OpenAI)* — Replicate **20 ICML 2024 Spotlight/Oral papers from scratch**, evaluated by 8,316 author-validated rubric sub-tasks. Best agent at release ~21%. 📄 [Paper](https://arxiv.org/abs/2504.01848)
 
 - **[ResearcherBench](https://github.com/GAIR-NLP/ResearcherBench)** *(GAIR-NLP)* — 65 expert-curated frontier AI research questions across 35 subjects; dual rubric + factual evaluation for Deep Research systems. 📄 [Paper](https://arxiv.org/abs/2507.16280)
