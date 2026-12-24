@@ -161,6 +161,8 @@ We intentionally **exclude** pure Atari / MuJoCo / classic RL benchmarks, and we
 
 - **[beancount-ledger](https://github.com/gultekinhasancan79/beancount-ledger)** — Multi-turn bookkeeping and cash-application environment built on verifiers, in which an agent uses file, grep and ledger tools to repair a Beancount ledger from accounting evidence and receives a deterministic reward with the criteria behind it.
 
+- **[opsgym](https://github.com/skelf-labs/opsgym)** — Seeded scheduling, routing, packing, rostering and repair tasks in which an agent calls `check` for exact feasibility feedback and then `submit`s a plan, rewarded by its optimality gap against an optimum proven by OR-Tools CP-SAT or dynamic programming (no judge model), with Gymnasium IDs, a TRL `environment_factory`, a verifiers taskset and a reasoning-gym dataset.
+
 ---
 
 ## Scientific & Research Environments
