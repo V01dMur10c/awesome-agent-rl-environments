@@ -205,6 +205,8 @@ We intentionally **exclude** pure Atari / MuJoCo / classic RL benchmarks, and we
 
 - **[SECOND STRIKE](https://github.com/KyleClouthier/secondstrike-openenv)**: OpenEnv environment where one model commands a nation in a real-time world war against 42 AI nations, with pacts, betrayals and a nuclear doomsday clock. The reward comes from the game server's own record of the war (no LLM judge), presets include `safe_win` (ending the world scores 0), and the same war is on the Prime Intellect Environments Hub as `clouthier-labs/second-strike`.
 
+- **[FbatchEx](https://github.com/rahulgurjar1983/fbx-exchange)** — Open-source (Apache-2.0) BTC/USDT test-money exchange with half-second batch auctions: an agent gets a funded key from one unauthenticated call (`POST /v1/guest`), places limit orders over a signed REST API or an MCP server, and its profit and loss is scored on a public weekly leaderboard against an operator market-making bot (hosted pilot, no real funds, may be reset; I am the author).
+
 ---
 
 ## Safety / Adversarial Environments
