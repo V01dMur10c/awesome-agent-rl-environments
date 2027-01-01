@@ -207,6 +207,8 @@ We intentionally **exclude** pure Atari / MuJoCo / classic RL benchmarks, and we
 
 - **[FbatchEx](https://github.com/rahulgurjar1983/fbx-exchange)** — Open-source (Apache-2.0) BTC/USDT test-money exchange with half-second batch auctions: an agent gets a funded key from one unauthenticated call (`POST /v1/guest`), places limit orders over a signed REST API or an MCP server, and its profit and loss is scored on a public weekly leaderboard against an operator market-making bot (hosted pilot, no real funds, may be reset; I am the author).
 
+- **[WareMax](https://github.com/darg-labs/waremax)** — An experimental text interface lets an agent assign warehouse robots to pick tasks or defer them, with the simulator scoring the shift by its final service level.
+
 ---
 
 ## Safety / Adversarial Environments
