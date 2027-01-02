@@ -99,6 +99,8 @@ We intentionally **exclude** pure Atari / MuJoCo / classic RL benchmarks, and we
 
 - **[swe-rl-envs](https://github.com/gultekinhasancan79/swe-rl-envs)** — Two small authored coding-agent environments with seeded defects, held-out tests kept out of the agent's container, and a nine-gate verifier that runs each candidate patch offline in a fresh digest-pinned Docker container and returns PASS/FAIL.
 
+- **[LOOM](https://github.com/newmoon-ai/loom)** *(arXiv 2026)* — General-purpose verifiable task synthesis and Harbor RL/evaluation environment spanning ten software engineering task types across nine languages, with 1,620 released executable Docker tasks and 7,001 recorded agent trajectories. 📄 [Paper](https://arxiv.org/abs/2612.48987)
+
 ---
 
 ## Web / Browser Environments
