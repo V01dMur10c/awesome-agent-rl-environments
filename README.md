@@ -99,6 +99,8 @@ We intentionally **exclude** pure Atari / MuJoCo / classic RL benchmarks, and we
 
 - **[swe-rl-envs](https://github.com/gultekinhasancan79/swe-rl-envs)** — Two small authored coding-agent environments with seeded defects, held-out tests kept out of the agent's container, and a nine-gate verifier that runs each candidate patch offline in a fresh digest-pinned Docker container and returns PASS/FAIL.
 
+- **[Repo2Env](https://github.com/newmoon-ai/repo2env)** *(arXiv 2026)* — Offline multi-revision "Super Docker" environment builder packaging Git history, toolchains, and historical dependencies across 1,000 repositories and nine ecosystems (82.1% 24-month continuous offline build coverage) as a reusable foundation for coding-agent RL environments. 📄 [Paper](https://arxiv.org/abs/2612.48987)
+
 ---
 
 ## Web / Browser Environments
